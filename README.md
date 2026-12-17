@@ -1,5 +1,7 @@
 # WebLLM · Chat con IA local
 
+![Portada de WebLLM con una captura de la interfaz](media/screenshot.png)
+
 Un chat en español que ejecuta modelos de lenguaje en tu navegador, sin clave de API ni servidor de inferencia.
 
 ## Cómo usarlo
